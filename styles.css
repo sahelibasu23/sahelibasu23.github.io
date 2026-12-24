@@ -1018,6 +1018,14 @@ footer p { font-size: 0.9rem; margin: 0; }
   margin-top: 28px;
 }
 
+.amazon-publishing-feature .applied-ai-action {
+  align-items: stretch;
+}
+
+.amazon-publishing-feature .applied-ai-action .button {
+  width: 100%;
+  text-align: center;
+}
 
 /* Assessment development portfolio section */
 .assessment-design-section { border-top: 1px solid var(--line); background: linear-gradient(180deg, rgba(24,56,95,0.025), transparent 28%); }
