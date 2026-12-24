@@ -1013,6 +1013,81 @@ footer p { font-size: 0.9rem; margin: 0; }
 }
 
 
+/* Amazon independent publishing feature */
+.amazon-publishing-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 30px;
+  align-items: center;
+  margin-top: 28px;
+  padding: 28px 32px;
+  background: linear-gradient(145deg, #ffffff, #f2f6fb);
+  border: 1px solid #c8d7e7;
+  border-radius: var(--radius);
+  box-shadow: 0 14px 36px rgba(24, 56, 95, 0.06);
+}
+
+.amazon-publishing-copy {
+  min-width: 0;
+}
+
+.amazon-publishing-copy .platform {
+  margin: 0 0 12px;
+}
+
+.amazon-publishing-copy h3 {
+  margin-bottom: 12px;
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+}
+
+.amazon-publishing-subtitle {
+  color: var(--accent);
+  font-weight: 720;
+  margin: 0 0 12px;
+}
+
+.amazon-publishing-copy > p:not(.platform) {
+  max-width: 850px;
+  font-size: 0.95rem;
+}
+
+.amazon-publishing-copy .featured-points {
+  margin: 18px 0 0;
+}
+
+.amazon-publishing-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 205px;
+}
+
+.amazon-publishing-action .public-status {
+  margin: 0;
+}
+
+.amazon-publishing-action .button {
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .amazon-publishing-feature {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .amazon-publishing-action {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .amazon-publishing-action .button {
+    width: 100%;
+  }
+}
+
+
 /* Assessment development portfolio section */
 .assessment-design-section { border-top: 1px solid var(--line); background: linear-gradient(180deg, rgba(24,56,95,0.025), transparent 28%); }
 .assessment-intro { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 58px; margin-bottom: 34px; }
