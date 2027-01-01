@@ -45,10 +45,21 @@ strong { color: var(--text); }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(251, 251, 250, 0.93);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--line);
+
+  background: linear-gradient(
+    115deg,
+    #ffffff 0%,
+    #f3f6fa 45%,
+    #eaf1f8 100%
+  );
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid #d8e2ed;
+  box-shadow: 0 5px 22px rgba(24, 56, 95, 0.055);
 }
+
 .nav {
   max-width: var(--max);
   margin: auto;
@@ -1250,7 +1261,7 @@ footer p { font-size: 0.9rem; margin: 0; }
   gap: 10px 25px;
   width: 100%;
   padding: 13px 0;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid rgba(24, 56, 95, 0.12);
 }
 
 .navlinks a {
