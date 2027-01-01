@@ -1430,3 +1430,10 @@ footer p { font-size: 0.9rem; margin: 0; }
     font-size: 1.35rem;
   }
 }
+
+.nav-profile-image {
+  border: 2px solid #d2dfed;
+  padding: 3px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(24, 56, 95, 0.10);
+}
