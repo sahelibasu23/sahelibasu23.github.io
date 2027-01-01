@@ -1304,3 +1304,71 @@ footer p { font-size: 0.9rem; margin: 0; }
     margin-left: auto;
   }
 }
+
+/* Top navigation row */
+.nav-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 17px 0;
+}
+
+/* Brand */
+.nav-top .brand {
+  margin-right: auto;
+  flex-shrink: 0;
+  font-size: 1.35rem;
+  font-weight: 850;
+  letter-spacing: -0.04em;
+}
+
+/* Quick navigation links */
+.nav-quicklink {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.nav-quicklink:hover {
+  color: var(--accent-strong);
+}
+
+/* Work with me */
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: white !important;
+  font-size: 0.85rem;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-cta:hover {
+  background: var(--accent-strong);
+}
+
+/* Mobile */
+@media (max-width: 850px) {
+  .nav-top {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .nav-top .menu {
+    display: inline-flex;
+  }
+
+  .nav-quicklink {
+    display: none;
+  }
+}
