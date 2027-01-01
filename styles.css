@@ -1372,3 +1372,50 @@ footer p { font-size: 0.9rem; margin: 0; }
     display: none;
   }
 }
+
+/* Brand identity with portrait */
+
+.brand-with-photo {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  margin-right: auto;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.nav-profile-image {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+  padding: 2px;
+  background: var(--surface);
+}
+
+.brand-name {
+  color: var(--text);
+  font-size: 1.65rem;
+  font-weight: 850;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.brand-with-photo:hover .brand-name {
+  color: var(--accent-strong);
+}
+
+@media (max-width: 600px) {
+  .nav-profile-image {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .brand-name {
+    font-size: 1.35rem;
+  }
+}
