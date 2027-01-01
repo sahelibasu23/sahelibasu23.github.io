@@ -1437,3 +1437,20 @@ footer p { font-size: 0.9rem; margin: 0; }
   background: #ffffff;
   box-shadow: 0 2px 8px rgba(24, 56, 95, 0.10);
 }
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.actions .button {
+  justify-content: center;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .actions {
+    grid-template-columns: 1fr;
+  }
+}
