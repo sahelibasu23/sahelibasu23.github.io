@@ -42,20 +42,42 @@
     }
     .impact-showcase-head p:last-child { margin-bottom: 0; }
     .impact-showcase-head .button { white-space: nowrap; }
-    .impact-metrics {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
-    }
-    .impact-metric {
-      position: relative;
-      min-height: 290px;
-      padding: 24px;
-      background: rgba(255,255,255,0.94);
-      border: 1px solid #d7e0ea;
-      border-radius: var(--radius);
-      box-shadow: 0 14px 36px rgba(24,56,95,0.055);
-    }
+
+  .impact-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.impact-metric {
+  position: relative;
+  min-height: 260px;
+  padding: 24px;
+  background: rgba(255,255,255,0.94);
+  border: 1px solid #d7e0ea;
+  border-radius: var(--radius);
+  box-shadow: 0 14px 36px rgba(24,56,95,0.055);
+}
+
+@media (max-width: 980px) {
+  .impact-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .impact-metric {
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 560px) {
+  .impact-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-metric {
+    min-height: 0;
+  }
+}
     .impact-index {
       display: inline-block;
       margin-bottom: 28px;
